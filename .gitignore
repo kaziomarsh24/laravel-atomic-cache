@@ -3,7 +3,6 @@ composer.lock
 .phpunit.result.cache
 .phpunit.cache
 phpunit.xml
-.env
 .DS_Store
 /storage
 
@@ -11,3 +10,4 @@ phpunit.xml
 /node_modules
 docs/.vitepress/dist
 docs/.vitepress/cache
+config.bat
